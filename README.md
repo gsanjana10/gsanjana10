@@ -1,143 +1,243 @@
 
+<div align="center">
 
-# 👩‍💻 About Me 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:6366F1,100:8B5CF6&height=230&section=header&text=Gampala%20Sanjana&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Full%20Stack%20%7C%20DevOps&descAlignY=58&descSize=18"/>
 
-- 🎓 Computer Science Engineering Graduate (2026)
-- 💻 Aspiring Software Engineer
-- 🛠️ Skilled in Java, Python, C, JavaScript, TypeScript, React.js, Angular, Spring Boot, Node.js, and Express.js
-- ⚙️ Experienced in Frontend Development, Backend REST APIs, and Database Management (MySQL, MongoDB, SQL)
-- ☁️ Familiar with Git, GitHub, Docker, Kubernetes, Jenkins, CI/CD, AWS, and Linux
-- 🚀 Passionate about building scalable, secure, and maintainable software solutions
-- 🎯 Open to Software Engineering, Full-Stack Developer Roles
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Software+Engineer;Java+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React.js;Cloud+%26+DevOps+Enthusiast;Building+Secure+and+Scalable+Applications"/>
 
+<br>
 
+![Profile Views](https://komarev.com/ghpvc/?username=gsanjana10&style=for-the-badge&color=blueviolet)
+![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-00C853?style=for-the-badge)
+![Availability](https://img.shields.io/badge/JOIN-IMMEDIATELY-EC4899?style=for-the-badge)
 
-# 🛠 Tech Arsenal
+</div>
 
-## 💻 Programming Languages
+---
+
+## 👩‍💻 About Me
+
+I am a Computer Science and Engineering graduate (2026) from KL University, passionate about Software Engineering, Full Stack Development and DevOps.
+
+I have hands-on experience in developing end-to-end web applications, building responsive user interfaces, integrating REST APIs, managing databases and implementing secure authentication.
+
+I enjoy solving technical challenges, writing clean and maintainable code, and exploring modern technologies to build scalable, reliable and user-friendly software solutions.
+
+- 🎓 B.Tech in Computer Science & Engineering | 2026
+- 💻 Passionate about Software Engineering and Full Stack Development
+- ⚙️ Interested in Backend Development and Application Security
+- ☁️ Exploring Cloud Computing, DevOps and Generative AI
+- 🌱 Continuous learner with a problem-solving mindset
+- 🎯 Open to Software Engineer, Software Developer and Full Stack Developer roles
+- 📍 India | Open to Relocation | Immediate Joiner
+
+---
+
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+### 💻 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
----
+### 🌐 Full Stack Development
 
-## 🌐 Full Stack Development
-
-### Frontend
+**Frontend**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 
-### Backend
+**Backend**
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-000000?style=for-the-badge&logo=Angular&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-43A047?style=for-the-badge&logo=spring&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-FF6F00?style=for-the-badge)
 
----
-
-## 🌐 Web Development
+### 🌐 Web Development
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-
----
-
-## 🗄 Database
+### 🗄️ Database
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
----
-
-## ☁️ DevOps & Cloud
+### ☁️ DevOps & Cloud
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-
-
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
-
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-
+![CI/CD](https://img.shields.io/badge/CI%2FCD-8B5CF6?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
----
+### 🧰 Tools & Platforms
 
-## 🧰 Tools & Platforms
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 ![Docker Desktop](https://img.shields.io/badge/Docker_Desktop-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
+### 🤖 Generative AI Tools
 
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-8957E5?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+</div>
 
 ---
 
-## 🤖 Generative AI Tools
+## 💻 Featured Projects
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+### 🛒 Full-Stack E-Commerce Web Application
 
+**Tech Stack:** Java, JSP, Servlets, JDBC, MySQL, JavaScript, HTML, CSS
 
-----
+- Developed an end-to-end e-commerce application with product filtering, shopping cart, wishlist and Buy Now functionality.
+- Implemented user and admin modules, OTP-based password reset and automated email notifications.
+- Integrated secure database operations and an admin dashboard for product management.
+
+### 📋 Secure Task Management System
+
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB
+
+- Developed a full-stack task management application with CRUD operations.
+- Implemented password hashing, secure cookie-based authentication and protected routes.
+- Built a responsive dashboard with user-specific task management, filtering and pagination.
+
+### 🎬 Movie Search Web Application
+
+**Tech Stack:** JavaScript, HTML, CSS, REST APIs
+
+- Developed a responsive movie search application using the OMDb API.
+- Integrated dynamic movie search, posters, release years, cast details and IMDb ratings.
+- Implemented error handling and fallback mechanisms for missing data and invalid searches.
+
+---
+
+## 💼 Internship Experience
+
+### Prodigy InfoTech — Web Development Intern
+
+**July 2024 – August 2024 | Remote**
+
+- Developed a responsive Weather Web Application using HTML, CSS and JavaScript.
+- Integrated the OpenWeather API to retrieve real-time weather information.
+- Implemented dynamic search functionality and error handling.
+
+### Swecha AP — Software Development Intern
+
+**May 2023 – June 2023 | Guntur**
+
+- Developed educational web applications using HTML, CSS and JavaScript.
+- Contributed to the Bridge the Digital Divide initiative.
+- Collaborated with team members to create accessible digital learning resources.
+
+---
 
 ## 🎓 Education
 
-### **Koneru Lakshmaiah University (KL University)**
-🎓 Bachelor of Technology (B.Tech) – Computer Science & Engineering
+**Koneru Lakshmaiah University (KL University)**
 
-📅 **2022 – 2026**  
-📊 **CGPA:** 8.47 / 10
+Bachelor of Technology — Computer Science & Engineering
 
-
----
-
-
-# 🤝 Connect With Me
-
-📧 **Email:** gsanjana319@gmail.com
-
-💼 **LinkedIn:** https://linkedin.com/in/gampala-sanjana
-
-🌐 **Portfolio:** https://gsanjanaportfolio.lovable.app/
-
-💻 **GitHub:** https://github.com/gsanjana10
+2022 – 2026 | CGPA: 8.47/10
 
 ---
 
-💼 Open to Internships & Full-Time Opportunities | Immediate Joiner 
+## 🏆 Certifications
 
-⭐ Always learning. Always building. Always improving.
+- Oracle Cloud Infrastructure Data Management Foundations Associate
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- PCAP – Certified Associate in Python Programming
+- Aviatrix ACE – Multicloud Network Associate
+- Claude with the Anthropic API
+- Spring MVC, Spring Boot and REST Controllers – Coursera
+- AWS Solutions Architecture Job Simulation – Forage
 
-🚀 Thanks for visiting my GitHub profile! Happy Coding! 
+---
 
-🤝 Let's connect and build something amazing together!
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=gsanjana10&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gsanjana10&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br><br>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=gsanjana10&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 📈 GitHub Contribution Graph
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gsanjana10&theme=tokyo-night&hide_border=true&area=true"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/gampala-sanjana/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://gampala-sanjana-port-w4hp.bolt.host">
+<img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<a href="https://github.com/gsanjana10">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Learn. Build. Innovate. Grow.
+
+**Thank you for visiting my GitHub profile!**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:6366F1,100:8B5CF6&height=120&section=footer"/>
+
+</div>
+
+
+
+
 
 
