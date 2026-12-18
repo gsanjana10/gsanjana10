@@ -239,19 +239,21 @@ A responsive movie discovery application that enables users to search for movies
 | **Koneru Lakshmaiah University (KL University)** | B.Tech in Computer Science & Engineering | **2022 – 2026** | **8.47/10** |
 
 ---
-
-
+ 
 ## 🏆 Certifications
 
-- Oracle Cloud Infrastructure Data Management Foundations Associate
-- Microsoft Certified: Azure Fundamentals (AZ-900)
-- PCAP – Certified Associate in Python Programming
-- Aviatrix ACE – Multicloud Network Associate
-- Claude with the Anthropic API
-- Spring MVC, Spring Boot and REST Controllers – Coursera
-- AWS Solutions Architecture Job Simulation – Forage
+| **📜 Certification** | **🏢 Issuer** |
+| --- | --- |
+| ☁️ **Oracle Cloud Infrastructure Data Management Foundations Associate** | Oracle |
+| 🌐 **Microsoft Certified: Azure Fundamentals (AZ-900)** | Microsoft |
+| 🤖 **AI Foundations** | OpenAI Academy |
+| 🔗 **ACE – Multicloud Network Associate** | Aviatrix |
+| 🧠 **Claude with the Anthropic API** | Anthropic |
+| 🍃 **Spring MVC, Spring Boot and REST Controllers** | Coursera |
+| 🛠️ **AWS Solutions Architecture Job Simulation** | AWS / Forage |
 
 ---
+
 
 ## 📊 GitHub Statistics
 
