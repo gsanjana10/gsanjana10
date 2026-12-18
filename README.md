@@ -17,7 +17,8 @@
 
 ## 👩‍💻 About Me
 
-<img align="right" alt="Female Software Developer" width="320" src="./coding-girl.png"/>
+<img align="right" alt="Female Developer" width="320" src="./coding-girl.png"/>
+
 
 
 I am a Computer Science and Engineering graduate (2026) from KL University, passionate about Software Engineering, Full Stack Development and DevOps.
