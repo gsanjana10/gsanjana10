@@ -116,51 +116,118 @@ I enjoy solving technical challenges, writing clean and maintainable code, and e
 
 ---
 
-## 💻 Featured Projects
 
-### 🛒 Full-Stack E-Commerce Web Application
+## 💼 Professional Journey
 
-**Tech Stack:** Java, JSP, Servlets, JDBC, MySQL, JavaScript, HTML, CSS
+### 🟦 **Prodigy InfoTech** | Web Development Intern
 
-- Developed an end-to-end e-commerce application with product filtering, shopping cart, wishlist and Buy Now functionality.
-- Implemented user and admin modules, OTP-based password reset and automated email notifications.
-- Integrated secure database operations and an admin dashboard for product management.
+> 📍 Remote • 📅 July 2024 – August 2024
 
-### 📋 Secure Task Management System
+🌐 **Web Application Development:** Developed a responsive Weather Web Application using HTML5, CSS3 and JavaScript, enabling users to access real-time weather information through city-based searches.
 
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB
+⚙️ **API Integration:** Integrated the OpenWeather REST API to retrieve and dynamically display temperature, humidity, weather conditions and location-specific information.
 
-- Developed a full-stack task management application with CRUD operations.
-- Implemented password hashing, secure cookie-based authentication and protected routes.
-- Built a responsive dashboard with user-specific task management, filtering and pagination.
+🎨 **Frontend Engineering:** Designed a responsive and user-friendly interface with dynamic DOM manipulation, asynchronous API requests and error-handling mechanisms.
 
-### 🎬 Movie Search Web Application
+🚀 **Deployment:** Utilized Git and GitHub for version control and deployed the application using GitHub Pages.
 
-**Tech Stack:** JavaScript, HTML, CSS, REST APIs
-
-- Developed a responsive movie search application using the OMDb API.
-- Integrated dynamic movie search, posters, release years, cast details and IMDb ratings.
-- Implemented error handling and fallback mechanisms for missing data and invalid searches.
+`HTML5` `CSS3` `JavaScript` `REST APIs` `OpenWeather API` `Git` `GitHub` `GitHub Pages`
 
 ---
 
-## 💼 Internship Experience
+### 🟩 **Swecha AP** | Software Development Intern
 
-### Prodigy InfoTech — Web Development Intern
+> 📍 Guntur, Andhra Pradesh, India • 📅 May 2023 – June 2023
 
-**July 2024 – August 2024 | Remote**
+💻 **Software Development:** Contributed to the Bridge the Digital Divide initiative by developing educational web applications for government school students.
 
-- Developed a responsive Weather Web Application using HTML, CSS and JavaScript.
-- Integrated the OpenWeather API to retrieve real-time weather information.
-- Implemented dynamic search functionality and error handling.
+🎨 **Frontend Development:** Built responsive and user-friendly web pages using HTML5, CSS3 and JavaScript to improve access to digital learning resources.
 
-### Swecha AP — Software Development Intern
+🤝 **Team Collaboration:** Collaborated with team members to understand project requirements, implement features and improve application usability.
 
-**May 2023 – June 2023 | Guntur**
+🔍 **Testing & Debugging:** Identified and resolved frontend issues to improve website functionality and user experience.
 
-- Developed educational web applications using HTML, CSS and JavaScript.
-- Contributed to the Bridge the Digital Divide initiative.
-- Collaborated with team members to create accessible digital learning resources.
+`HTML5` `CSS3` `JavaScript` `Web Development` `Debugging` `Problem Solving` `Team Collaboration`
+
+---
+
+<img width="100%" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif"/>
+
+## 🚀 Featured Projects
+
+### 🛒 **Full-Stack E-Commerce Web Application**
+
+An end-to-end e-commerce web application designed to deliver a seamless online shopping experience with secure authentication, product management and integrated database operations.
+
+🏗️ **Architecture:** Developed a Java-based full-stack application using JSP, Servlets and JDBC, integrating frontend interfaces with backend business logic and MySQL database operations.
+
+🔐 **Security & Authentication:** Implemented separate User and Admin modules, OTP-based password reset, automated email notifications and parameterized SQL queries to mitigate SQL injection risks.
+
+✨ **Key Features:**
+
+- Category-based product filtering and browsing.
+- Shopping cart, wishlist and Buy Now functionality.
+- User authentication and account management.
+- Admin dashboard for product management.
+- Automated email notifications and OTP verification.
+
+💾 **Database Management:** Designed relational database structures and implemented CRUD operations using JDBC and MySQL.
+
+`Java` `JSP` `Servlets` `JDBC` `MySQL` `JavaScript` `HTML5` `CSS3` `SQL` `Authentication`
+
+---
+
+### 📋 **Secure Task Management System**
+
+A full-stack task management application focused on secure authentication, personalized task management and responsive user experience.
+
+🏗️ **Full-Stack Architecture:** Developed a React.js frontend integrated with a Node.js and Express.js backend, using MongoDB for persistent data storage and REST APIs for client-server communication.
+
+🔐 **Security First:** Implemented password hashing, HttpOnly and SameSite cookies, custom authentication middleware and protected React Router routes to secure application access.
+
+⚡ **Backend Engineering:** Developed user-scoped database queries to ensure isolated task access, along with CRUD operations, filtering and pagination.
+
+✨ **Key Features:**
+
+- Secure user registration and login.
+- Create, read, update and delete tasks.
+- User-specific task management.
+- Protected frontend and backend routes.
+- Task filtering and pagination.
+- Responsive and interactive dashboard.
+
+`React.js` `Node.js` `Express.js` `MongoDB` `JavaScript` `REST APIs` `CRUD` `Authentication` `Middleware` `Application Security`
+
+---
+
+### 🎬 **Movie Search Web Application**
+
+A responsive movie discovery application that enables users to search for movies and explore detailed information through real-time REST API integration.
+
+⚙️ **API Integration:** Integrated the OMDb REST API to dynamically retrieve movie information, including titles, posters, release years, cast details and IMDb ratings.
+
+🎨 **Frontend Engineering:** Developed an interactive and responsive interface using HTML5, CSS3 and JavaScript with dynamic DOM manipulation and asynchronous API requests.
+
+🔍 **Search & Filtering:** Implemented dynamic movie search and IMDb rating-based sorting to improve movie discovery and navigation.
+
+✨ **Key Features:**
+
+- Dynamic movie search functionality.
+- Movie posters, release years and cast information.
+- IMDb ratings and rating-based sorting.
+- Fallback handling for unavailable movie posters.
+- Error handling for invalid searches.
+- Responsive and user-friendly interface.
+
+`JavaScript` `HTML5` `CSS3` `REST APIs` `OMDb API` `JSON` `DOM Manipulation` `Asynchronous Programming`
+
+---
+
+<img width="100%" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif"/>
+
+
+
+
 
 ---
 
