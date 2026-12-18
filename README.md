@@ -1,3 +1,4 @@
+<img width="1983" height="793" alt="Minimalist Desktop Contact Banner" src="https://github.com/user-attachments/assets/09c18e8a-a7e3-43d5-84c7-f699719566ba" />
 
 <div align="center">
 
