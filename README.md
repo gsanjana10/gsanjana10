@@ -231,15 +231,15 @@ A responsive movie discovery application that enables users to search for movies
 
 ---
 
+
 ## 🎓 Education
 
-**Koneru Lakshmaiah University (KL University)**
-
-Bachelor of Technology — Computer Science & Engineering
-
-2022 – 2026 | CGPA: 8.47/10
+| **🏛️ Institution** | **🎓 Degree** | **📅 Year** | **📊 CGPA** |
+| --- | --- | --- | --- |
+| **Koneru Lakshmaiah University (KL University)** | B.Tech in Computer Science & Engineering | **2022 – 2026** | **8.47/10** |
 
 ---
+
 
 ## 🏆 Certifications
 
