@@ -287,7 +287,7 @@ A responsive movie discovery application that enables users to search for movies
 
 **🎯 Targeting:** `Software Engineer` • `Software Developer` • `Java Developer` • `Java Full Stack Developer` • `Backend Developer`
 
-**📍 Preferred Locations:** `Hyderabad` • `Bengaluru` • `Open to Relocation` • `Remote`
+**📍 Location Flexibility:** `Open to Relocation` • `On-site` • `Hybrid` • `Remote`
 
 **🌱 Learn. Build. Innovate. Grow.**
 
