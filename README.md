@@ -10,7 +10,6 @@
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=gsanjana10&style=for-the-badge&color=blueviolet)
 ![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-00C853?style=for-the-badge)
 ![Availability](https://img.shields.io/badge/JOIN-IMMEDIATELY-EC4899?style=for-the-badge)
 
