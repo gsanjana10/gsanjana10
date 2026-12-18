@@ -17,19 +17,22 @@
 
 ## 👩‍💻 About Me
 
+<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+
 I am a Computer Science and Engineering graduate (2026) from KL University, passionate about Software Engineering, Full Stack Development and DevOps.
 
 I have hands-on experience in developing end-to-end web applications, building responsive user interfaces, integrating REST APIs, managing databases and implementing secure authentication.
 
 I enjoy solving technical challenges, writing clean and maintainable code, and exploring modern technologies to build scalable, reliable and user-friendly software solutions.
 
-- 🎓 B.Tech in Computer Science & Engineering | 2026
-- 💻 Passionate about Software Engineering and Full Stack Development
-- ⚙️ Interested in Backend Development and Application Security
-- ☁️ Exploring Cloud Computing, DevOps and Generative AI
-- 🌱 Continuous learner with a problem-solving mindset
-- 🎯 Open to Software Engineer, Software Developer and Full Stack Developer roles
-- 📍 India | Open to Relocation | Immediate Joiner
+🎓 B.Tech in Computer Science & Engineering | 2026
+💻 Passionate about Software Engineering and Full Stack Development
+⚙️ Interested in Backend Development and Application Security
+☁️ Exploring Cloud Computing, DevOps and Generative AI
+🌱 Continuous learner with a problem-solving mindset
+🎯 Open to Software Engineer, Software Developer and Full Stack Developer roles
+
 
 ---
 
