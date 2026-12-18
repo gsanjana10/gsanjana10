@@ -26,13 +26,16 @@ I have hands-on experience in developing end-to-end web applications, building r
 
 I enjoy solving technical challenges, writing clean and maintainable code, and exploring modern technologies to build scalable, reliable and user-friendly software solutions.
 
-🎓 B.Tech in Computer Science & Engineering | 2026
-💻 Passionate about Software Engineering and Full Stack Development
-⚙️ Interested in Backend Development and Application Security
-☁️ Exploring Cloud Computing, DevOps and Generative AI
-🌱 Continuous learner with a problem-solving mindset
-🎯 Open to Software Engineer, Software Developer and Full Stack Developer roles
-
+- 🎓 Computer Science & Engineering Graduate (2026)
+- 💻 Passionate about Software Engineering and Full Stack Development
+- 🛠️ Skilled in Java, Python, JavaScript, Spring Boot and React.js
+- ⚙️ Hands-on experience in Frontend Development, Backend Development and REST APIs
+- 🗄️ Experienced in Database Management and Secure Authentication
+- ☁️ Familiar with Cloud Computing, DevOps and CI/CD
+- 🤖 Exploring Generative AI and AI-powered Developer Tools
+- 🚀 Passionate about building scalable, secure and maintainable software solutions
+- 🌱 Continuous learner with a strong problem-solving mindset
+- 🎯 Open to Software Engineer, Software Developer and Full Stack Developer roles
 
 ---
 
