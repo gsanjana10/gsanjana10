@@ -271,15 +271,6 @@ A responsive movie discovery application that enables users to search for movies
 
 ---
 
-## 📈 GitHub Contribution Graph
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gsanjana10&theme=tokyo-night&hide_border=true&area=true"/>
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
