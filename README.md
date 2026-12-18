@@ -272,38 +272,25 @@ A responsive movie discovery application that enables users to search for movies
 ---
 
 
-## 🤝 Let's Connect
-
 <div align="center">
 
-<a href="https://www.linkedin.com/in/gampala-sanjana/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+## 🤝 Let's Build Something Amazing Together
 
-<a href="https://gampala-sanjana-port-w4hp.bolt.host">
-<img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000)](https://www.linkedin.com/in/gampala-sanjana/)
+[![Email](https://img.shields.io/badge/Email-REACH%20OUT-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:gsanjana319@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-EXPLORE-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=000000)](https://gampala-sanjana-port-w4hp.bolt.host)
+[![GitHub](https://img.shields.io/badge/GitHub-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/gsanjana10)
 
-<a href="https://github.com/gsanjana10">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+### ✨ 💼 Open to Full-Time Opportunities — Immediate Joiner
 
-</div>
+**🎯 Targeting:** `Software Engineer` • `Software Developer` • `Java Developer` • `Java Full Stack Developer` • `Backend Developer`
 
----
+**📍 Preferred Locations:** `Hyderabad` • `Bengaluru` • `Open to Relocation` • `Remote`
 
-<div align="center">
+**🌱 Learn. Build. Innovate. Grow.**
 
-### ✨ Learn. Build. Innovate. Grow.
-
-**Thank you for visiting my GitHub profile!**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:6366F1,100:8B5CF6&height=120&section=footer"/>
+<img width="100%" src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg"/>
 
 </div>
-
-
-
-
 
 
