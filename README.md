@@ -2,7 +2,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:6366F1,100:8B5CF6&height=230&section=header&text=Gampala%20Sanjana&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Full%20Stack%20%7C%20DevOps&descAlignY=58&descSize=18"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:6366F1,100:8B5CF6&height=230&section=header&text=Gampala%20Sanjana&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Software%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=17"/>
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Software+Engineer;Java+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React.js;Cloud+%26+DevOps+Enthusiast;Building+Secure+and+Scalable+Applications"/>
 
