@@ -67,7 +67,6 @@ I enjoy solving technical challenges, writing clean and maintainable code, and e
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-43A047?style=for-the-badge&logo=spring&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-FF6F00?style=for-the-badge)
 
