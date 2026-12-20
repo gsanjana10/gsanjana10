@@ -291,7 +291,7 @@ A responsive movie discovery application that enables users to search for movies
 
 ---
 
-### 💖 Thank You for Visiting My Profile!
+### ✨ Thank You for Visiting My Profile!
 
 **🌱 Learn. Build. Innovate. Grow.**
 
