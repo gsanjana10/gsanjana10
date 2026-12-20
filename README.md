@@ -273,6 +273,7 @@ A responsive movie discovery application that enables users to search for movies
 ---
 
 
+
 <div align="center">
 
 ## 🤝 Let's Build Something Amazing Together
@@ -288,10 +289,15 @@ A responsive movie discovery application that enables users to search for movies
 
 **📍 Location Flexibility:** `Open to Relocation` • `On-site` • `Hybrid` • `Remote`
 
+---
+
+### 💖 Thank You for Visiting My Profile!
+
 **🌱 Learn. Build. Innovate. Grow.**
 
 <img width="100%" src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg"/>
 
 </div>
+
 
 
