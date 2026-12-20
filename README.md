@@ -241,10 +241,12 @@ A responsive movie discovery application that enables users to search for movies
  
 ## 🏆 Certifications
 
+
 | **📜 Certification** | **🏢 Issuer** |
 | --- | --- |
 | ☁️ **Oracle Cloud Infrastructure Data Management Foundations Associate** | Oracle |
 | 🌐 **Microsoft Certified: Azure Fundamentals (AZ-900)** | Microsoft |
+| ☕ **TalentNext – Java Full Stack Development** | Wipro |
 | 🤖 **AI Foundations** | OpenAI Academy |
 | 🔗 **ACE – Multicloud Network Associate** | Aviatrix |
 | 🧠 **Claude with the Anthropic API** | Anthropic |
